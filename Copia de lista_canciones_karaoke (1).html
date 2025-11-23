@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Juego de Karaoke – Categorías Interactivas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f5f5f5;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .categoria {
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+    .categoria h2 {
+      margin: 0;
+      padding: 15px;
+      cursor: pointer;
+      background: #0077cc;
+      color: white;
+      font-size: 20px;
+    }
+    .contenido {
+      display: none;
+      padding: 20px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    a {
+      color: #0077cc;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Juego de Karaoke – Canciones por Categorías</h1>
+
+  <div class="categoria">
+    <h2 onclick="toggle(this)">🎤 Pop en Español</h2>
+    <div class="contenido">
+      <ul>
+        <li>Shakira – La Tortura — <a href="https://www.youtube.com/watch?v=Dsp_8Lm1eSk" target="_blank">YouTube</a></li>
+        <li>Juanes – A Dios le Pido — <a href="https://www.youtube.com/watch?v=kRt2sRyup6A" target="_blank">YouTube</a></li>
+        <li>Reik – Me Niego — <a href="https://www.youtube.com/watch?v=8F7bLV5iFNg" target="_blank">YouTube</a></li>
+        <li>Camila – Todo Cambió — <a href="https://www.youtube.com/watch?v=1O4qT1d_Hk8" target="_blank">YouTube</a></li>
+        <li>La Oreja de Van Gogh – Rosas — <a href="https://www.youtube.com/watch?v=GX8Hg6kWQYI" target="_blank">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2 onclick="toggle(this)">🎸 Rock / Baladas en Español</h2>
+    <div class="contenido">
+      <ul>
+        <li>Maná – Rayando el Sol — <a href="https://www.youtube.com/watch?v=ZLOT3T82Y4A">YouTube</a></li>
+        <li>Los Prisioneros – Tren al Sur — <a href="https://www.youtube.com/watch?v=Y8Z4q8OqjJg">YouTube</a></li>
+        <li>Vicentico – Los Caminos de la Vida — <a href="https://www.youtube.com/watch?v=2sW0tTfGs3Y">YouTube</a></li>
+        <li>Aventura – Obsesión — <a href="https://www.youtube.com/watch?v=qqZ7eJkT4YE">YouTube</a></li>
+        <li>Sin Bandera – Entra en mi Vida — <a href="https://www.youtube.com/watch?v=YbJOTdZBX1g">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2 onclick="toggle(this)">🎶 Vallenato / Tropical</h2>
+    <div class="contenido">
+      <ul>
+        <li>Diomedes Díaz – Sin Medir Distancia — <a href="https://www.youtube.com/watch?v=Xj5iVfn5j50">YouTube</a></li>
+        <li>Marc Anthony – Vivir Mi Vida — <a href="https://www.youtube.com/watch?v=YXnjy5YlDwk">YouTube</a></li>
+        <li>Carlos Vives – La Bicicleta — <a href="https://www.youtube.com/watch?v=V-uKkoJg0O4">YouTube</a></li>
+        <li>Karol G – Provenza — <a href="https://www.youtube.com/watch?v=Ca9feDrKX70">YouTube</a></li>
+        <li>Enrique Iglesias – Héroe — <a href="https://www.youtube.com/watch?v=koJlIGDImiU">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2 onclick="toggle(this)">🎤 Pop en Inglés</h2>
+    <div class="contenido">
+      <ul>
+        <li>Adele – Rolling in the Deep — <a href="https://www.youtube.com/watch?v=rYEDA3JcQqw">YouTube</a></li>
+        <li>Ed Sheeran – Shape of You — <a href="https://www.youtube.com/watch?v=JGwWNGJdvx8">YouTube</a></li>
+        <li>Bruno Mars – Uptown Funk — <a href="https://www.youtube.com/watch?v=OPf0YbXqDm0">YouTube</a></li>
+        <li>Maroon 5 – Sugar — <a href="https://www.youtube.com/watch?v=09R8_2nJtjg">YouTube</a></li>
+        <li>Cyndi Lauper – Girls Just Want to Have Fun — <a href="https://www.youtube.com/watch?v=PIb6AZdTr-A">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2 onclick="toggle(this)">🎸 Rock / Clásicos en Inglés</h2>
+    <div class="contenido">
+      <ul>
+        <li>Queen – Bohemian Rhapsody — <a href="https://www.youtube.com/watch?v=fJ9rUzIMcZQ">YouTube</a></li>
+        <li>Bon Jovi – Livin' On a Prayer — <a href="https://www.youtube.com/watch?v=lDK9QqIzhwk">YouTube</a></li>
+        <li>Journey – Don't Stop Believin' — <a href="https://www.youtube.com/watch?v=1k8craCGpgs">YouTube</a></li>
+        <li>Eagles – Hotel California — <a href="https://www.youtube.com/watch?v=EqPtz5qN7HM">YouTube</a></li>
+        <li>Survivor – Eye of the Tiger — <a href="https://www.youtube.com/watch?v=btPJPFnesV4">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="categoria">
+    <h2 onclick="toggle(this)">🌍 Otros Éxitos Internacionales</h2>
+    <div class="contenido">
+      <ul>
+        <li>Toto – Africa — <a href="https://www.youtube.com/watch?v=FTQbiNvZqaY">YouTube</a></li>
+        <li>Michael Jackson – Billie Jean — <a href="https://www.youtube.com/watch?v=Zi_XLOBDo_Y">YouTube</a></li>
+        <li>Whitney Houston – I Will Always Love You — <a href="https://www.youtube.com/watch?v=3JWTaaS7LdU">YouTube</a></li>
+        <li>ABBA – Dancing Queen — <a href="https://www.youtube.com/watch?v=xFrGuyw1V8s">YouTube</a></li>
+        <li>Madonna – Like a Prayer — <a href="https://www.youtube.com/watch?v=79fzeNUqQbQ">YouTube</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function toggle(element) {
+      const content = element.nextElementSibling;
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
